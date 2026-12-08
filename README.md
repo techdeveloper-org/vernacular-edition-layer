@@ -14,7 +14,7 @@ A repeatable translation and review pipeline that turns one validated English ti
 
 ## The problem
 
-A repeatable translation and review pipeline that turns one validated English title into Hindi, Marathi and Tamil editions without shipping machine-translated slop.
+India's reading demand in regional languages is mass-scale, but the supply is roughly 70% fiction. Practical non-fiction is under-produced, and raw machine translation is worse than no edition at all.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
