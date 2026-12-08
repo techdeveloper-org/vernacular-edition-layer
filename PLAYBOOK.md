@@ -10,7 +10,7 @@
 | **Incremental effort** | ~30% of the original title **[A]** |
 | **Status** | Phase 4 — applied to whichever title has the best sell-through |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -212,4 +212,4 @@ A "no" to question 4 sends the chapter back. This gate is the entire value of th
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [01 — Scheme Guides](01-government-scheme-citizen-guides.md) · [05 — NPS / Personal Finance](05-vernacular-personal-finance-nps.md)*
+*Related: [Playbook README](README.md · [01 — Scheme Guides](01-government-scheme-citizen-guides.md) · [05 — NPS / Personal Finance](05-vernacular-personal-finance-nps.md)*
